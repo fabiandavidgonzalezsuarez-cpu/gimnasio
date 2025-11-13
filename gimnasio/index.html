@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Power Gym - Transforma tu Cuerpo</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header con navegación -->
+    <header>
+        <nav class="navbar">
+            <div class="logo">
+                <h1>💪 Power Gym</h1>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#clases">Clases</a></li>
+                <li><a href="#membresias">Membresías</a></li>
+                <li><a href="#entrenadores">Entrenadores</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Sección Hero/Banner principal -->
+    <section id="inicio" class="hero">
+        <div class="hero-content">
+            <h2>Transforma tu cuerpo, transforma tu vida</h2>
+            <p>Únete al gimnasio más moderno de la ciudad</p>
+            <button class="cta-button" onclick="mostrarFormulario()">¡Inscríbete Gratis!</button>
+        </div>
+    </section>
+
+    <!-- Sección de Clases -->
+    <section id="clases" class="clases-section">
+        <h2>Nuestras Clases</h2>
+        <div class="clases-grid">
+            <div class="clase-card">
+                <h3>🏋️ CrossFit</h3>
+                <p><strong>Horario:</strong> Lunes, Miércoles, Viernes - 7:00 AM y 6:00 PM</p>
+                <p><strong>Instructor:</strong> Carlos Rodríguez</p>
+                <button onclick="inscribirse('CrossFit')">Reservar Clase</button>
+            </div>
+            
+            <div class="clase-card">
+                <h3>🧘 Yoga</h3>
+                <p><strong>Horario:</strong> Martes y Jueves - 8:00 AM y 7:00 PM</p>
+                <p><strong>Instructor:</strong> Ana García</p>
+                <button onclick="inscribirse('Yoga')">Reservar Clase</button>
+            </div>
+            
+            <div class="clase-card">
+                <h3>🥊 Boxeo</h3>
+                <p><strong>Horario:</strong> Lunes a Viernes - 5:00 PM</p>
+                <p><strong>Instructor:</strong> Miguel Torres</p>
+                <button onclick="inscribirse('Boxeo')">Reservar Clase</button>
+            </div>
+            
+            <div class="clase-card">
+                <h3>💃 Zumba</h3>
+                <p><strong>Horario:</strong> Lunes, Miércoles, Viernes - 9:00 AM y 6:00 PM</p>
+                <p><strong>Instructor:</strong> Laura Martínez</p>
+                <button onclick="inscribirse('Zumba')">Reservar Clase</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección de Membresías -->
+    <section id="membresias" class="membresias-section">
+        <h2>Planes de Membresía</h2>
+        <div class="planes-grid">
+            <div class="plan-card">
+                <h3>Básico</h3>
+                <p class="precio">$30<span>/mes</span></p>
+                <ul>
+                    <li>✅ Acceso a área de pesas</li>
+                    <li>✅ Vestidores y duchas</li>
+                    <li>❌ Clases grupales</li>
+                    <li>❌ Entrenador personal</li>
+                </ul>
+                <button onclick="seleccionarPlan('Básico')">Seleccionar</button>
+            </div>
+            
+            <div class="plan-card popular">
+                <h3>Premium</h3>
+                <p class="precio">$50<span>/mes</span></p>
+                <ul>
+                    <li>✅ Acceso a área de pesas</li>
+                    <li>✅ Todas las clases grupales</li>
+                    <li>✅ 2 sesiones con entrenador</li>
+                    <li>✅ Acceso los fines de semana</li>
+                </ul>
+                <button onclick="seleccionarPlan('Premium')">Seleccionar</button>
+            </div>
+            
+            <div class="plan-card">
+                <h3>VIP</h3>
+                <p class="precio">$80<span>/mes</span></p>
+                <ul>
+                    <li>✅ Todo lo del plan Premium</li>
+                    <li>✅ Entrenador personal ilimitado</li>
+                    <li>✅ Nutricionista incluido</li>
+                    <li>✅ Acceso 24/7</li>
+                </ul>
+                <button onclick="seleccionarPlan('VIP')">Seleccionar</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección de Contacto -->
+    <section id="contacto" class="contacto-section">
+        <h2>Contáctanos</h2>
+        <div class="contacto-grid">
+            <div class="info-contacto">
+                <h3>📞 Información de Contacto</h3>
+                <p><strong>Teléfono:</strong> +1 234 567 890</p>
+                <p><strong>Email:</strong> info@powergym.com</p>
+                <p><strong>Dirección:</strong> Av. Principal #123, Ciudad</p>
+                <p><strong>Horario:</strong> Lunes a Domingo 5:00 AM - 11:00 PM</p>
+            </div>
+            
+            <form class="formulario-contacto" onsubmit="enviarFormulario(event)">
+                <h3>✉️ Envíanos un mensaje</h3>
+                <input type="text" placeholder="Tu nombre" required>
+                <input type="email" placeholder="Tu email" required>
+                <textarea placeholder="Tu mensaje..." rows="5" required></textarea>
+                <button type="submit">Enviar Mensaje</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <p>&copy; 2024 Power Gym. Todos los derechos reservados.</p>
+            <div class="social-links">
+                <a href="#">📘 Facebook</a>
+                <a href="#">📷 Instagram</a>
+                <a href="#">🐦 Twitter</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
